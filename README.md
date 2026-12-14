@@ -1,4 +1,4 @@
-# django_silk_practice
+# django-url-shortener-silk
 
 整合 Django、Django Ninja 與 django-silk 的短網址服務及效能分析練習。
 
@@ -25,4 +25,4 @@ python manage.py runserver
 
 本文件依公開主分支的目錄、既有文件與可讀取原始碼整理。上述指令與操作流程尚待實際環境驗證。
 
-[GitHub 專案](https://github.com/southdog0311/django_silk_practice)
+[GitHub 專案](https://github.com/southdog0311/django-url-shortener-silk)
